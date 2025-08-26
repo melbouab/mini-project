@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  background: lightblue;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  height: 400px;
+}
+span {
+  display: block;
+  height: 50px;
+  width: 50px;
+  border: 1px solid;
+  cursor: pointer;
+  font-size: 20px;
+}
+.cnt {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 10px;
+}
+.number {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+.number span {
+  background-color: aqua;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.operation span {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
